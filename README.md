@@ -15,7 +15,6 @@ A responsive personal portfolio website built with HTML, CSS, and vanilla JavaSc
 
 - `index.html` - page content and section structure
 - `styles-clean.css` - active stylesheet linked by `index.html`
-- `styles.css` - older stylesheet; it is not currently loaded by the page
 - `script.js` - mobile navigation and scroll-reveal behavior
 - `profile-photo.jpg` - portrait displayed in the hero section
 
