@@ -1,88 +1,128 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Nasser Abukhalil — Computer Science student and aspiring technology professional">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f1eee3">
+  <meta name="description" content="Nasser Abukhalil — Computer Science student interested in data, databases, networks, and practical software solutions.">
   <title>Nasser Abukhalil — Computer Science Student</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles-clean.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-  <nav class="nav" aria-label="Main navigation">
-    <a class="brand" href="#top" aria-label="Back to top">NA<span>.</span></a>
-    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle menu"><span></span><span></span></button>
-    <div class="nav-links" id="nav-links">
-      <a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
-    </div>
-  </nav>
-
-  <main id="top">
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-copy reveal">
-        <p class="eyebrow"><span></span> Open to learning opportunities</p>
-        <h1 id="hero-title">Computer Science.<br><em>Student</em></h1>
-        <p class="hero-intro">I'm Nasser, interested in Database Systems, data analysis, networks, and building actual digital solutions to the concurrent problems.</p>
-        <div class="hero-actions">
-          <a class="button primary" href="#skills">View my skills <span>↓</span></a>
-          <a class="text-link" href="#contact">Let's talk <span>→</span></a>
-        </div>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#top" aria-label="Nasser Abukhalil, home">NA<span>.</span></a>
+      <div class="nav-actions">
+        <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+          <span class="theme-icon" aria-hidden="true">☾</span><span class="theme-label">Dark mode</span>
+        </button>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation menu">
+          <span></span><span></span>
+        </button>
       </div>
-      <div class="hero-art reveal" aria-label="Profile photo">
-        <div class="portrait"><img src="profile-photo.jpg" alt="Nasser Abukhalil"></div>
-        <div class="float-card card-years"><strong>CS</strong><span>Shaqra University<br>Student</span></div>
-        <div class="float-card card-projects"><strong>2+</strong><span>Regional academic<br>awards</span></div>
+      <div class="nav-links" id="nav-links">
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-inner container">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span aria-hidden="true"></span> Open to learning opportunities</p>
+          <h1 id="hero-title">Computer Science.<br><em>Student</em></h1>
+          <p class="hero-intro">I'm Nasser, a Computer Science student interested in database systems, data analysis, networks, and building practical digital solutions.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#skills">View my skills <span aria-hidden="true">↓</span></a>
+            <a class="text-link" href="#contact">Let's talk <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+        <div class="hero-art reveal" role="group" aria-label="Profile and highlights">
+          <div class="portrait"><img src="profile-photo.jpg" alt="Nasser Abukhalil" fetchpriority="high"></div>
+          <div class="float-card card-years"><strong>CS</strong><span>Shaqra University<br>student</span></div>
+          <div class="float-card card-projects"><strong>2+</strong><span>Regional academic<br>awards</span></div>
+        </div>
       </div>
     </section>
 
     <section class="marquee" aria-label="Areas of interest">
       <div class="marquee-track">
-        <div class="marquee-group"><span>Programming</span><b>✦</b><span>Python Analysis</span><b>✦</b><span>Database Systems</span><b>✦</b><span>Computer Networks</span><b>✦</b><span>Web Fundamentals</span><b>✦</b></div>
+        <div class="marquee-group"><span>Programming</span><b aria-hidden="true">✦</b><span>Python Analysis</span><b aria-hidden="true">✦</b><span>Database Systems</span><b aria-hidden="true">✦</b><span>Computer Networks</span><b aria-hidden="true">✦</b><span>Web Fundamentals</span><b aria-hidden="true">✦</b></div>
         <div class="marquee-group" aria-hidden="true"><span>Programming</span><b>✦</b><span>Python Analysis</span><b>✦</b><span>Database Systems</span><b>✦</b><span>Computer Networks</span><b>✦</b><span>Web Fundamentals</span><b>✦</b></div>
       </div>
     </section>
 
-    <section class="section about" id="about">
+    <section class="section about container" id="about" aria-labelledby="about-title">
       <div class="section-label reveal"><span>01</span><p>About me</p></div>
       <div class="about-grid">
-        <h2 class="reveal">I like figuring out how things work—and building them <em>better.</em></h2>
+        <h2 class="reveal" id="about-title">I like figuring out how things work—and building them <em>better.</em></h2>
         <div class="about-copy reveal">
           <p>I am a Computer Science student at Shaqra University. I enjoy understanding how systems work and turning problems into clear, useful solutions.</p>
-          <p>My main interests include Python analysis, database work with MySQL, software programming, web development basics, and computer networking. I am also developing my practical knowledge through structured Cisco courses and hands-on learning.</p>
-          <a class="text-link" href="#education">My education <span>→</span></a>
+          <p>My main interests include Python analysis, database work with MySQL, software programming, web development basics, and computer networking. I am also developing my practical knowledge through Cisco courses and hands-on learning.</p>
+          <a class="text-link" href="#education">My education <span aria-hidden="true">→</span></a>
         </div>
       </div>
-      <div class="stats reveal"><div><strong>4.5+</strong><span>CGPA / 5.0</span></div><div><strong>6</strong><span>Programming languages & web basics</span></div><div><strong>2+</strong><span>Regional academic prizes</span></div><div><strong>Cisco</strong><span>Professional courses</span></div></div>
-    </section>
-
-    <section class="section education" id="education">
-      <div class="section-label reveal"><span>02</span><p>Education</p></div>
-      <div class="education-layout">
-        <h2 class="reveal">My learning<br><em>journey.</em></h2>
-        <div class="timeline">
-          <article class="timeline-item reveal"><div class="timeline-meta"><span>High school</span><h3>King Abdullah HighSchool</h3></div><div><h4>Academic excellence</h4><p>Won a couple of regional prizes for academic excellence.</p></div></article>
-          <article class="timeline-item reveal"><div class="timeline-meta"><span>University</span><h3>Shaqra University</h3></div><div><h4>5th Semester</h4><p>Studying with the best professors and peers.</p></div></article>
-        </div>
+      <div class="stats reveal" aria-label="Highlights">
+        <div><strong>4.5+</strong><span>CGPA / 5.0</span></div>
+        <div><strong>6</strong><span>Programming languages &amp; web basics</span></div>
+        <div><strong>2+</strong><span>Regional academic prizes</span></div>
+        <div><strong>Cisco</strong><span>Professional courses</span></div>
       </div>
     </section>
 
-    <section class="section work" id="skills">
-      <div class="section-label reveal"><span>03</span><p>Skills & courses</p></div>
-      <div class="work-heading reveal"><h2>What I'm building <em>on.</em></h2></div>
+    <section class="section education" id="education" aria-labelledby="education-title">
+      <div class="container">
+        <div class="section-label reveal"><span>02</span><p>Education</p></div>
+        <div class="education-layout">
+          <h2 class="reveal" id="education-title">My learning<br><em>journey.</em></h2>
+          <div class="timeline">
+            <article class="timeline-item reveal">
+              <div class="timeline-meta"><span>High school</span><h3>King Abdullah High School</h3></div>
+              <div><h4>Academic excellence</h4><p>Received regional prizes for academic excellence.</p></div>
+            </article>
+            <article class="timeline-item reveal">
+              <div class="timeline-meta"><span>University</span><h3>Shaqra University</h3></div>
+              <div><h4>Computer Science · 5th semester</h4><p>Studying Computer Science and building a strong foundation with professors and peers.</p></div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section work container" id="skills" aria-labelledby="skills-title">
+      <div class="section-label reveal"><span>03</span><p>Skills &amp; courses</p></div>
+      <div class="work-heading reveal"><h2 id="skills-title">What I'm building <em>on.</em></h2></div>
       <div class="skills-grid">
-        <article class="skill-card reveal"><p>01 · Programming</p><h3>Languages</h3><ul><li>Python</li><li>Java</li><li>C++</li><li>HTML & CSS</li><li>Basic JavaScript</li></ul></article>
+        <article class="skill-card reveal"><p>01 · Programming</p><h3>Languages</h3><ul><li>Python</li><li>Java</li><li>C++</li><li>HTML &amp; CSS</li><li>Basic JavaScript</li></ul></article>
         <article class="skill-card reveal"><p>02 · Technology</p><h3>Core interests</h3><ul><li>Python data analysis</li><li>Database systems</li><li>MySQL</li><li>Computer networks</li><li>Web development fundamentals</li></ul></article>
-        <article class="skill-card reveal"><p>03 · Courses & learning</p><h3>Completed courses</h3><ul><li>Advanced Database course</li><li>Network courses</li><li>Java</li><li>Python</li><li>Web Development Essentials</li><li>Networks Advanced</li></ul></article>
+        <article class="skill-card reveal"><p>03 · Courses &amp; learning</p><h3>Courses</h3><ul><li>Advanced Database course</li><li>Network courses</li><li>Java</li><li>Python</li><li>Web Development Essentials</li><li>Advanced Networks</li></ul></article>
       </div>
     </section>
 
-    <section class="contact" id="contact">
-      <div class="contact-inner reveal"><p class="eyebrow"><span></span> Let's connect</p><h2>Interested ?<br><em>I'd be glad to talk.</em></h2><div class="contact-actions"><a class="button light" href="mailto:abwkhlylnasr78@gmail.com">abwkhlylnasr78@gmail.com <span>→</span></a><a class="button linkedin-button" href="https://www.linkedin.com/in/nasser-abukhalil-1222a4405" target="_blank" rel="noopener noreferrer">LinkedIn <span>→</span></a></div></div>
-      <footer><a class="brand footer-brand" href="#top">NA<span>.</span></a><p>© 2026 Nasser Abukhalil</p><div><a href="mailto:abwkhlylnasr78@gmail.com">Email</a><a href="https://www.linkedin.com/in/nasser-abukhalil-1222a4405" target="_blank" rel="noopener noreferrer">LinkedIn</a></div></footer>
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="contact-inner container reveal">
+        <p class="eyebrow"><span aria-hidden="true"></span> Let's connect</p>
+        <h2 id="contact-title">Interested?<br><em>I'd be glad to talk.</em></h2>
+        <div class="contact-actions">
+          <a class="button light" href="mailto:abwkhlylnasr78@gmail.com">abwkhlylnasr78@gmail.com <span aria-hidden="true">→</span></a>
+          <a class="button linkedin-button" href="https://www.linkedin.com/in/nasser-abukhalil-1222a4405" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+      <footer class="container">
+        <a class="brand footer-brand" href="#top" aria-label="Back to top">NA<span>.</span></a>
+        <p>© <span id="current-year">2026</span> Nasser Abukhalil</p>
+        <div><a href="mailto:abwkhlylnasr78@gmail.com">Email</a><a href="https://www.linkedin.com/in/nasser-abukhalil-1222a4405" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
+      </footer>
     </section>
   </main>
-  <script src="script.js"></script>
 </body>
 </html>
