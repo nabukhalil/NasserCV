@@ -23,3 +23,34 @@ const observer = new IntersectionObserver(entries => {
 }, { threshold: 0.12 });
 
 document.querySelectorAll('.reveal').forEach(element => observer.observe(element));
+
+// Add an accessible theme switch to the navigation.
+const themeToggle = document.createElement('button');
+themeToggle.className = 'theme-toggle';
+themeToggle.type = 'button';
+themeToggle.setAttribute('aria-label', 'Switch to dark mode');
+themeToggle.setAttribute('aria-pressed', 'false');
+themeToggle.innerHTML = '<span class="theme-icon" aria-hidden="true">☾</span><span class="theme-label">Dark mode</span>';
+navLinks.parentElement.insertBefore(themeToggle, navLinks);
+
+const savedTheme = localStorage.getItem('nasser-cv-theme');
+if (savedTheme === 'dark') {
+  document.body.dataset.theme = 'dark';
+}
+
+function updateThemeButton() {
+  const isDark = document.body.dataset.theme === 'dark';
+  themeToggle.setAttribute('aria-pressed', String(isDark));
+  themeToggle.setAttribute('aria-label', `Switch to ${isDark ? 'light' : 'dark'} mode`);
+  themeToggle.innerHTML = isDark
+    ? '<span class="theme-icon" aria-hidden="true">☀</span><span class="theme-label">Light mode</span>'
+    : '<span class="theme-icon" aria-hidden="true">☾</span><span class="theme-label">Dark mode</span>';
+}
+
+updateThemeButton();
+themeToggle.addEventListener('click', () => {
+  const isDark = document.body.dataset.theme !== 'dark';
+  document.body.dataset.theme = isDark ? 'dark' : 'light';
+  localStorage.setItem('nasser-cv-theme', isDark ? 'dark' : 'light');
+  updateThemeButton();
+});
