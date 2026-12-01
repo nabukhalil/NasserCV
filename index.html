@@ -3,90 +3,85 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Nasser Abukhalil — Computer Science student at Shaqra University">
-  <title>Nasser Abukhalil — Portfolio</title>
+  <meta name="description" content="Nasser Abukhalil — Computer Science student and aspiring technology professional">
+  <title>Nasser Abukhalil — Computer Science Student</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles-clean.css">
 </head>
 <body>
-  <aside class="profile-sidebar">
-    <div class="profile-top">
-      <a class="sidebar-brand" href="#top" aria-label="Back to top">NA<span>.</span></a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="sidebar-nav" aria-label="Toggle navigation"><span></span><span></span></button>
+  <nav class="nav" aria-label="Main navigation">
+    <a class="brand" href="#top" aria-label="Back to top">NA<span>.</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle menu"><span></span><span></span></button>
+    <div class="nav-links" id="nav-links">
+      <a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
     </div>
-
-    <div class="profile-card">
-      <img class="profile-photo" src="profile-photo.jpg" alt="Nasser Abukhalil">
-      <p class="profile-kicker">Computer Science Student</p>
-      <h1>Nasser<br>Abukhalil</h1>
-      <p class="profile-summary">Interested in databases, data analysis, networking, and building practical digital solutions.</p>
-      <div class="profile-contact">
-        <a href="mailto:abwkhylnasr78@gmail.com" aria-label="Email Nasser">Email</a>
-        <a href="https://www.linkedin.com/in/nasser-abukhalil-1222a4405" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-        <a href="https://www.credly.com/users/nasser-abukhalil" target="_blank" rel="noopener noreferrer">Credly</a>
-      </div>
-    </div>
-
-    <nav class="sidebar-nav" id="sidebar-nav" aria-label="Main navigation">
-      <a class="active" href="#about"><span>01</span> About</a>
-      <a href="#education"><span>02</span> Education</a>
-      <a href="#skills"><span>03</span> Skills & Courses</a>
-      <a href="#contact"><span>04</span> Contact</a>
-    </nav>
-  </aside>
+  </nav>
 
   <main id="top">
-    <section class="section about-section" id="about">
-      <div class="section-heading reveal"><p>01 — About</p><h2>Turning complex ideas into <em>clear solutions.</em></h2></div>
-      <div class="about-layout reveal">
-        <p class="lead">I am a Computer Science student at Shaqra University with a strong interest in how systems work and how technology can solve real problems.</p>
-        <div class="body-copy">
-          <p>I enjoy Python data analysis, database systems with MySQL, software programming, web fundamentals, and computer networking.</p>
-          <p>I am developing my practical knowledge through structured Cisco courses, academic projects, and hands-on learning.</p>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span></span> Open to learning opportunities</p>
+        <h1 id="hero-title">Computer Science.<br><em>Student</em></h1>
+        <p class="hero-intro">I'm Nasser, interested in Database Systems, data analysis, networks, and building actual digital solutions to the concurrent problems.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#skills">View my skills <span>↓</span></a>
+          <a class="text-link" href="#contact">Let's talk <span>→</span></a>
         </div>
       </div>
-      <div class="stats reveal">
-        <div><strong>4.5+</strong><span>CGPA / 5.00</span></div>
-        <div><strong>6</strong><span>Languages & basics</span></div>
-        <div><strong>2+</strong><span>Academic prizes</span></div>
-        <div><strong>Cisco</strong><span>Professional courses</span></div>
+      <div class="hero-art reveal" aria-label="Profile photo">
+        <div class="portrait"><img src="profile-photo.jpg" alt="Nasser Abukhalil"></div>
+        <div class="float-card card-years"><strong>CS</strong><span>Shaqra University<br>Student</span></div>
+        <div class="float-card card-projects"><strong>2+</strong><span>Regional academic<br>awards</span></div>
       </div>
     </section>
 
-    <section class="section education-section" id="education">
-      <div class="section-heading reveal"><p>02 — Education</p><h2>My learning <em>journey.</em></h2></div>
-      <div class="timeline reveal">
-        <article>
-          <div class="timeline-date">2019 — 2022</div>
-          <div><p class="timeline-type">High School</p><h3>King Abdullah High School</h3><p>Won regional academic prizes for excellence.</p></div>
-        </article>
-        <article>
-          <div class="timeline-date">2023 — Present</div>
-          <div><p class="timeline-type">University</p><h3>Shaqra University</h3><p>Fifth semester — Computer Science.</p></div>
-        </article>
+    <section class="marquee" aria-label="Areas of interest">
+      <div class="marquee-track">
+        <div class="marquee-group"><span>Programming</span><b>✦</b><span>Python Analysis</span><b>✦</b><span>Database Systems</span><b>✦</b><span>Computer Networks</span><b>✦</b><span>Web Fundamentals</span><b>✦</b></div>
+        <div class="marquee-group" aria-hidden="true"><span>Programming</span><b>✦</b><span>Python Analysis</span><b>✦</b><span>Database Systems</span><b>✦</b><span>Computer Networks</span><b>✦</b><span>Web Fundamentals</span><b>✦</b></div>
       </div>
     </section>
 
-    <section class="section skills-section" id="skills">
-      <div class="section-heading reveal"><p>03 — Skills & Courses</p><h2>What I'm <em>building on.</em></h2></div>
-      <div class="skill-grid">
-        <article class="reveal"><p class="card-number">01</p><h3>Programming</h3><ul><li>Python</li><li>Java</li><li>C++</li><li>HTML & CSS</li><li>Basic JavaScript</li></ul></article>
-        <article class="reveal"><p class="card-number">02</p><h3>Core Interests</h3><ul><li>Python data analysis</li><li>Database systems</li><li>MySQL</li><li>Computer networks</li><li>Web fundamentals</li></ul></article>
-        <article class="reveal"><p class="card-number">03</p><h3>Courses</h3><ul><li>Advanced Database</li><li>Network courses</li><li>Java & Python</li><li>Web Development Essentials</li><li>Networks Advanced</li></ul><a class="credly-button" href="https://www.credly.com/users/nasser-abukhalil" target="_blank" rel="noopener noreferrer">View Credly badges <span>↗</span></a></article>
+    <section class="section about" id="about">
+      <div class="section-label reveal"><span>01</span><p>About me</p></div>
+      <div class="about-grid">
+        <h2 class="reveal">I like figuring out how things work—and building them <em>better.</em></h2>
+        <div class="about-copy reveal">
+          <p>I am a Computer Science student at Shaqra University. I enjoy understanding how systems work and turning problems into clear, useful solutions.</p>
+          <p>My main interests include Python analysis, database work with MySQL, software programming, web development basics, and computer networking. I am also developing my practical knowledge through structured Cisco courses and hands-on learning.</p>
+          <a class="text-link" href="#education">My education <span>→</span></a>
+        </div>
+      </div>
+      <div class="stats reveal"><div><strong>4.5+</strong><span>CGPA / 5.0</span></div><div><strong>6</strong><span>Programming languages & web basics</span></div><div><strong>2+</strong><span>Regional academic prizes</span></div><div><strong>Cisco</strong><span>Professional courses</span></div></div>
+    </section>
+
+    <section class="section education" id="education">
+      <div class="section-label reveal"><span>02</span><p>Education</p></div>
+      <div class="education-layout">
+        <h2 class="reveal">My learning<br><em>journey.</em></h2>
+        <div class="timeline">
+          <article class="timeline-item reveal"><div class="timeline-meta"><span>High school</span><h3>King Abdullah HighSchool</h3></div><div><h4>Academic excellence</h4><p>Won a couple of regional prizes for academic excellence.</p></div></article>
+          <article class="timeline-item reveal"><div class="timeline-meta"><span>University</span><h3>Shaqra University</h3></div><div><h4>5th Semester</h4><p>Studying with the best professors and peers.</p></div></article>
+        </div>
       </div>
     </section>
 
-    <section class="section contact-section" id="contact">
-      <div class="section-heading reveal"><p>04 — Contact</p><h2>Let's work <em>together.</em></h2></div>
-      <div class="contact-card reveal">
-        <p>Interested in connecting, collaborating, or discussing an opportunity?</p>
-        <a href="mailto:abwkhylnasr78@gmail.com">abwkhylnasr78@gmail.com <span>↗</span></a>
+    <section class="section work" id="skills">
+      <div class="section-label reveal"><span>03</span><p>Skills & courses</p></div>
+      <div class="work-heading reveal"><h2>What I'm building <em>on.</em></h2></div>
+      <div class="skills-grid">
+        <article class="skill-card reveal"><p>01 · Programming</p><h3>Languages</h3><ul><li>Python</li><li>Java</li><li>C++</li><li>HTML & CSS</li><li>Basic JavaScript</li></ul></article>
+        <article class="skill-card reveal"><p>02 · Technology</p><h3>Core interests</h3><ul><li>Python data analysis</li><li>Database systems</li><li>MySQL</li><li>Computer networks</li><li>Web development fundamentals</li></ul></article>
+        <article class="skill-card reveal"><p>03 · Courses & learning</p><h3>Completed courses</h3><ul><li>Advanced Database course</li><li>Network courses</li><li>Java</li><li>Python</li><li>Web Development Essentials</li><li>Networks Advanced</li></ul></article>
       </div>
     </section>
 
-    <footer><p>© 2026 Nasser Abukhalil</p><a href="#top">Back to top ↑</a></footer>
+    <section class="contact" id="contact">
+      <div class="contact-inner reveal"><p class="eyebrow"><span></span> Let's connect</p><h2>Interested ?<br><em>I'd be glad to talk.</em></h2><div class="contact-actions"><a class="button light" href="mailto:abwkhlylnasr78@gmail.com">abwkhlylnasr78@gmail.com <span>→</span></a><a class="button linkedin-button" href="https://www.linkedin.com/in/nasser-abukhalil-1222a4405" target="_blank" rel="noopener noreferrer">LinkedIn <span>→</span></a></div></div>
+      <footer><a class="brand footer-brand" href="#top">NA<span>.</span></a><p>© 2026 Nasser Abukhalil</p><div><a href="mailto:abwkhlylnasr78@gmail.com">Email</a><a href="https://www.linkedin.com/in/nasser-abukhalil-1222a4405" target="_blank" rel="noopener noreferrer">LinkedIn</a></div></footer>
+    </section>
   </main>
   <script src="script.js"></script>
 </body>
