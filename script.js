@@ -2,53 +2,9 @@
   'use strict';
 
   const root = document.documentElement;
-  const body = document.body;
   const menuToggle = document.querySelector('.menu-toggle');
   const navLinks = document.querySelector('.nav-links');
-  const themeToggle = document.querySelector('.theme-toggle');
   const year = document.querySelector('#current-year');
-  const storageKey = 'nasser-cv-theme';
-
-  function readSavedTheme() {
-    try {
-      return window.localStorage.getItem(storageKey);
-    } catch (error) {
-      return null;
-    }
-  }
-
-  function saveTheme(theme) {
-    try {
-      window.localStorage.setItem(storageKey, theme);
-    } catch (error) {
-      // The selected theme still applies for this page view if storage is unavailable.
-    }
-  }
-
-  const savedTheme = readSavedTheme();
-  const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
-  body.dataset.theme = savedTheme === 'light' || savedTheme === 'dark'
-    ? savedTheme
-    : (prefersDark ? 'dark' : 'light');
-
-  function updateThemeButton() {
-    if (!themeToggle) return;
-    const isDark = body.dataset.theme === 'dark';
-    const icon = themeToggle.querySelector('.theme-icon');
-    const label = themeToggle.querySelector('.theme-label');
-    themeToggle.setAttribute('aria-pressed', String(isDark));
-    themeToggle.setAttribute('aria-label', `Switch to ${isDark ? 'light' : 'dark'} mode`);
-    if (icon) icon.textContent = isDark ? '☀' : '☾';
-    if (label) label.textContent = isDark ? 'Light mode' : 'Dark mode';
-  }
-
-  updateThemeButton();
-  themeToggle?.addEventListener('click', () => {
-    const nextTheme = body.dataset.theme === 'dark' ? 'light' : 'dark';
-    body.dataset.theme = nextTheme;
-    saveTheme(nextTheme);
-    updateThemeButton();
-  });
 
   function closeMenu() {
     if (!menuToggle || !navLinks) return;
